@@ -1,0 +1,7 @@
+# made by the notebook, too big for git
+data/
+models/
+results/scores/
+results/plot_test.csv
+.ipynb_checkpoints/
+__pycache__/
